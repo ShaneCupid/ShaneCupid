@@ -63,5 +63,5 @@ Dad. Husband. Soccer player. Systems thinker.
 <p align="center"><i>If we build systems that understand people, we build systems worth keeping.</i></p>
 
 <!-- AIEYU:UPDATED:START -->
-<sub>Auto-updated 2026-12-05 14:28 UTC</sub>
+<sub>Auto-updated 2026-12-06 14:29 UTC</sub>
 <!-- AIEYU:UPDATED:END -->
