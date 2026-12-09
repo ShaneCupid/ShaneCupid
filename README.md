@@ -20,7 +20,7 @@ I'm Shane Cupid, founder of **AIEYU**. We build adaptive AI infrastructure for t
 <!-- AIEYU:BUILDING:START -->
 <img src="./assets/commits.svg" alt="Commits per day across AIEYU repos" width="100%">
 
-- **u-navigate** · 117 commits in the last 14 days · last push 2026-12-07
+- **u-navigate** · 107 commits in the last 14 days · last push 2026-12-07
 <!-- AIEYU:BUILDING:END -->
 
 ## The AIEYU ecosystem
@@ -63,5 +63,5 @@ Dad. Husband. Soccer player. Systems thinker.
 <p align="center"><i>If we build systems that understand people, we build systems worth keeping.</i></p>
 
 <!-- AIEYU:UPDATED:START -->
-<sub>Auto-updated 2026-12-08 16:50 UTC</sub>
+<sub>Auto-updated 2026-12-09 19:04 UTC</sub>
 <!-- AIEYU:UPDATED:END -->
